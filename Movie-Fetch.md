@@ -3,7 +3,7 @@
 Method **GET**
 
 ```
-https://movierulez.vercel.app/get?url=<movie-nam
+https://movierulez.vercel.app/get?url=<movie-name>
 ```
 
 Sample Requests
